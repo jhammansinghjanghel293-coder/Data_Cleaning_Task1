@@ -1,0 +1,21 @@
+Data Cleaning Summary
+
+Checked dataset for missing values and filled them appropriately:
+
+Replaced missing numerical values (like Age or Income) with their average.
+
+Filled missing text values (like Gender) with “Not Available”.
+
+Removed duplicate records using Excel’s Remove Duplicates feature to ensure data accuracy.
+
+Standardized text values for consistency (e.g., converted “male”, “MALE” → “Male”).
+
+Renamed column headers to be clean, lowercase, and uniform (e.g., Customer ID → customer_id).
+
+Checked and corrected data types:
+
+Numbers (Age, Income, Score) formatted as Number.
+
+Gender formatted as Text.
+
+Verified overall data quality to ensure there are no empty or inconsistent entries.
